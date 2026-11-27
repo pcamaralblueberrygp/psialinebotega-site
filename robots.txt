@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://psialinebotega.com.br/sitemap.xml
+Sitemap: https://www.psialinebotega.com.br/sitemap.xml
